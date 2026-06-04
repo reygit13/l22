@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+<h1>Argument Object</h1>
+
+<p>Argument object is an array like object which is available inside all the functions. It contains the values of the
+    arguments passed to that function.</p>
+
+<script>
+    function sum() {
+        let total = 0;
+        for (let i = 0; i < arguments.length; i++) {
+            total += arguments[i];
+        }
+        return total;
+    }
+    console.log(sum(1, 2, 3, 4)); // 10
+</script>
+</body>
+</html>
